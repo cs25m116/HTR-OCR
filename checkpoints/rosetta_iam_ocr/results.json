@@ -1,0 +1,23 @@
+{
+  "epochs": [
+    {
+      "epoch": 1,
+      "optimizer_steps": 80,
+      "mean_training_loss": 3.331282341480255,
+      "context_lines": 0,
+      "elapsed_seconds": 32.37,
+      "mean_training_cer": 1.0310258121208467
+    },
+    {
+      "epoch": 2,
+      "optimizer_steps": 80,
+      "mean_training_loss": 3.1533049285411834,
+      "context_lines": 0,
+      "elapsed_seconds": 34.41,
+      "mean_training_cer": 0.9961091740605557
+    }
+  ],
+  "target_epochs": 2,
+  "completed_epochs": 2,
+  "training_status": "complete"
+}

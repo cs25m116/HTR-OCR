@@ -1,0 +1,301 @@
+{
+  "setting": "independently generated strings in the specified font",
+  "font": "Arial Italic.ttf",
+  "checkpoint": "checkpoints/rosetta_synthetic_diagnostic/icl_TrAutoreg_8ICLlayers_4ICLheads_relativeCAT_1MaxCtxtLines_100synth_fonts_FTscript_NOImgAug_PosStatic_scratch.pt",
+  "metrics": {
+    "queries": 32,
+    "exact_matches": 0,
+    "relabeled_exact_matches": 0,
+    "cer": 2.040983606557377
+  },
+  "examples": [
+    {
+      "reference": "fabdfdcb",
+      "context": "ecdbaf",
+      "prediction": "dddddddddddddddddd",
+      "ended_with_eos": false,
+      "relabeled_context": "fdecba",
+      "relabeled_reference": "abceaedc",
+      "relabeled_prediction": "eeeeeeeeeeeeeeeeee"
+    },
+    {
+      "reference": "cffeadde",
+      "context": "cafbed",
+      "prediction": "ffffffffffffffffff",
+      "ended_with_eos": false,
+      "relabeled_context": "dfaebc",
+      "relabeled_reference": "daabfccb",
+      "relabeled_prediction": "aaaaaaaaaaaaaaaaaa"
+    },
+    {
+      "reference": "fabbccf",
+      "context": "fdebca",
+      "prediction": "eeeeeeeeeeeeeeeeee",
+      "ended_with_eos": false,
+      "relabeled_context": "aefcdb",
+      "relabeled_reference": "abccdda",
+      "relabeled_prediction": "ffffffffffffffffff"
+    },
+    {
+      "reference": "dcdbcaccecf",
+      "context": "dafecb",
+      "prediction": "ffffffffffffffffff",
+      "ended_with_eos": false,
+      "relabeled_context": "cfabde",
+      "relabeled_reference": "cdcedfddbda",
+      "relabeled_prediction": "aaaaaaaaaaaaaaaaaa"
+    },
+    {
+      "reference": "adcbdfb",
+      "context": "fdabce",
+      "prediction": "aaaaaaaaaaaaaaaaaa",
+      "ended_with_eos": false,
+      "relabeled_context": "aebcdf",
+      "relabeled_reference": "bedceac",
+      "relabeled_prediction": "bbbbbbbbbbbbbbbbbb"
+    },
+    {
+      "reference": "eafbafcac",
+      "context": "dafbec",
+      "prediction": "ffffffffffffffffff",
+      "ended_with_eos": false,
+      "relabeled_context": "cfaebd",
+      "relabeled_reference": "bfaefadfd",
+      "relabeled_prediction": "aaaaaaaaaaaaaaaaaa"
+    },
+    {
+      "reference": "bbbfefac",
+      "context": "acfbde",
+      "prediction": "ffffffffffffffffff",
+      "ended_with_eos": false,
+      "relabeled_context": "bdacef",
+      "relabeled_reference": "cccafabd",
+      "relabeled_prediction": "aaaaaaaaaaaaaaaaaa"
+    },
+    {
+      "reference": "ccafbc",
+      "context": "edbfac",
+      "prediction": "bbbbbbbbbbbbbbbbbb",
+      "ended_with_eos": false,
+      "relabeled_context": "bceafd",
+      "relabeled_reference": "ddfaed",
+      "relabeled_prediction": "eeeeeeeeeeeeeeeeee"
+    },
+    {
+      "reference": "deacbcbfddf",
+      "context": "fecabd",
+      "prediction": "cccccccccccccccccc",
+      "ended_with_eos": false,
+      "relabeled_context": "afdbce",
+      "relabeled_reference": "efbdcdcaeea",
+      "relabeled_prediction": "dddddddddddddddddd"
+    },
+    {
+      "reference": "cfaeedccd",
+      "context": "dfcbae",
+      "prediction": "cccccccccccccccccc",
+      "ended_with_eos": false,
+      "relabeled_context": "cadefb",
+      "relabeled_reference": "dafbbcddc",
+      "relabeled_prediction": "dddddddddddddddddd"
+    },
+    {
+      "reference": "cfccffaeb",
+      "context": "adbcef",
+      "prediction": "bbbbbbbbbbbbbbbbbb",
+      "ended_with_eos": false,
+      "relabeled_context": "becdfa",
+      "relabeled_reference": "daddaabfc",
+      "relabeled_prediction": "cccccccccccccccccc"
+    },
+    {
+      "reference": "fddbbf",
+      "context": "adfcbe",
+      "prediction": "ffffffffffffffffff",
+      "ended_with_eos": false,
+      "relabeled_context": "fcadeb",
+      "relabeled_reference": "acceea",
+      "relabeled_prediction": "aaaaaaaaaaaaaaaaaa"
+    },
+    {
+      "reference": "cfefcfe",
+      "context": "adbcef",
+      "prediction": "bbbbbbbbbbbbbbbbbb",
+      "ended_with_eos": false,
+      "relabeled_context": "becdfa",
+      "relabeled_reference": "dafadaf",
+      "relabeled_prediction": "cccccccccccccccccc"
+    },
+    {
+      "reference": "fcafbbb",
+      "context": "dfbeac",
+      "prediction": "bbbbbbbbbbbbbbbbbb",
+      "ended_with_eos": false,
+      "relabeled_context": "caebfd",
+      "relabeled_reference": "adfaeee",
+      "relabeled_prediction": "eeeeeeeeeeeeeeeeee"
+    },
+    {
+      "reference": "deaabdf",
+      "context": "edcbfa",
+      "prediction": "cccccccccccccccccc",
+      "ended_with_eos": false,
+      "relabeled_context": "fedcab",
+      "relabeled_reference": "efbbcea",
+      "relabeled_prediction": "dddddddddddddddddd"
+    },
+    {
+      "reference": "edffefacab",
+      "context": "bafecd",
+      "prediction": "ffffffffffffffffff",
+      "ended_with_eos": false,
+      "relabeled_context": "efabdc",
+      "relabeled_reference": "bcaabafdfe",
+      "relabeled_prediction": "aaaaaaaaaaaaaaaaaa"
+    },
+    {
+      "reference": "fbcaaffc",
+      "context": "adebcf",
+      "prediction": "eeeeeeeeeeeeeeeeee",
+      "ended_with_eos": false,
+      "relabeled_context": "befcda",
+      "relabeled_reference": "acdbbaad",
+      "relabeled_prediction": "ffffffffffffffffff"
+    },
+    {
+      "reference": "bfcdbebd",
+      "context": "dfecab",
+      "prediction": "eeeeeeeeeeeeeeeeee",
+      "ended_with_eos": false,
+      "relabeled_context": "cabdfe",
+      "relabeled_reference": "eadcebec",
+      "relabeled_prediction": "bbbbbbbbbbbbbbbbbb"
+    },
+    {
+      "reference": "eaaaaedcd",
+      "context": "dabfce",
+      "prediction": "bbbbbbbbbbbbbbbbbb",
+      "ended_with_eos": false,
+      "relabeled_context": "ebcadf",
+      "relabeled_reference": "fbbbbfede",
+      "relabeled_prediction": "cccccccccccccccccc"
+    },
+    {
+      "reference": "edfacebdfe",
+      "context": "bedcaf",
+      "prediction": "dddddddddddddddddd",
+      "ended_with_eos": false,
+      "relabeled_context": "ebcdfa",
+      "relabeled_reference": "bcafdbecab",
+      "relabeled_prediction": "cccccccccccccccccc"
+    },
+    {
+      "reference": "ccfde",
+      "context": "cdfabe",
+      "prediction": "",
+      "ended_with_eos": true,
+      "relabeled_context": "deabcf",
+      "relabeled_reference": "ddaef",
+      "relabeled_prediction": ""
+    },
+    {
+      "reference": "dfcfaa",
+      "context": "bafdec",
+      "prediction": "",
+      "ended_with_eos": true,
+      "relabeled_context": "efacbd",
+      "relabeled_reference": "cadaff",
+      "relabeled_prediction": ""
+    },
+    {
+      "reference": "befdaff",
+      "context": "ebfcad",
+      "prediction": "ffffffffffffffffff",
+      "ended_with_eos": false,
+      "relabeled_context": "fcadbe",
+      "relabeled_reference": "cfaebaa",
+      "relabeled_prediction": "aaaaaaaaaaaaaaaaaa"
+    },
+    {
+      "reference": "ebcebb",
+      "context": "febdac",
+      "prediction": "bbbbbbbbbbbbbbbbbb",
+      "ended_with_eos": false,
+      "relabeled_context": "abecfd",
+      "relabeled_reference": "bedbee",
+      "relabeled_prediction": "eeeeeeeeeeeeeeeeee"
+    },
+    {
+      "reference": "dbdfdce",
+      "context": "ebcfda",
+      "prediction": "cccccccccccccccccc",
+      "ended_with_eos": false,
+      "relabeled_context": "fcdaeb",
+      "relabeled_reference": "eceaedf",
+      "relabeled_prediction": "dddddddddddddddddd"
+    },
+    {
+      "reference": "eeddc",
+      "context": "dfbcea",
+      "prediction": "bbbbbbbbbbbbbbbbbb",
+      "ended_with_eos": false,
+      "relabeled_context": "caedbf",
+      "relabeled_reference": "bbccd",
+      "relabeled_prediction": "eeeeeeeeeeeeeeeeee"
+    },
+    {
+      "reference": "fcfbabce",
+      "context": "dcbaef",
+      "prediction": "bbbbbbbbbbbbbbbbbb",
+      "ended_with_eos": false,
+      "relabeled_context": "edcbfa",
+      "relabeled_reference": "adacbcdf",
+      "relabeled_prediction": "cccccccccccccccccc"
+    },
+    {
+      "reference": "abada",
+      "context": "efbcad",
+      "prediction": "bbbbbbbbbbbbbbbbbb",
+      "ended_with_eos": false,
+      "relabeled_context": "baedfc",
+      "relabeled_reference": "fefcf",
+      "relabeled_prediction": "eeeeeeeeeeeeeeeeee"
+    },
+    {
+      "reference": "cefacd",
+      "context": "aedcfb",
+      "prediction": "dddddddddddddddddd",
+      "ended_with_eos": false,
+      "relabeled_context": "bfedac",
+      "relabeled_reference": "dfabde",
+      "relabeled_prediction": "eeeeeeeeeeeeeeeeee"
+    },
+    {
+      "reference": "bfebabf",
+      "context": "dfcabe",
+      "prediction": "cccccccccccccccccc",
+      "ended_with_eos": false,
+      "relabeled_context": "cadfeb",
+      "relabeled_reference": "eabefea",
+      "relabeled_prediction": "dddddddddddddddddd"
+    },
+    {
+      "reference": "dabeeefceda",
+      "context": "fbadce",
+      "prediction": "aaaaaaaaaaaaaaaaaa",
+      "ended_with_eos": false,
+      "relabeled_context": "acbedf",
+      "relabeled_reference": "ebcfffadfeb",
+      "relabeled_prediction": "bbbbbbbbbbbbbbbbbb"
+    },
+    {
+      "reference": "bfffaf",
+      "context": "fdbeca",
+      "prediction": "",
+      "ended_with_eos": true,
+      "relabeled_context": "acebdf",
+      "relabeled_reference": "eaaafa",
+      "relabeled_prediction": ""
+    }
+  ]
+}

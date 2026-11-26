@@ -1,0 +1,26 @@
+{
+  "model": "microsoft/trocr-base-handwritten",
+  "selection": "Four query lines from the attention figure",
+  "transcriptions": [
+    {
+      "id": "g04-081-00",
+      "reference": "On hearing that I was to leave Tatsfield and come to",
+      "prediction": "On hearing that I was to leave Tatsfield and come to"
+    },
+    {
+      "id": "g07-026a-01",
+      "reference": "betrayed him , betrayed him not twice , as",
+      "prediction": "betrayed him , betrayed him not twice , as"
+    },
+    {
+      "id": "a03-043-05",
+      "reference": "Lester Pearson acceptable to the people",
+      "prediction": "Lester Pearson acceptable to the people"
+    },
+    {
+      "id": "f04-079-07",
+      "reference": "this stretch of line , but no information was",
+      "prediction": "this stretch of line , but no information was"
+    }
+  ]
+}

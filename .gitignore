@@ -1,0 +1,36 @@
+__pycache__/
+*.pyc
+
+# Model weights and other large artifacts
+*.pt
+*.pth
+
+# Include small checkpoint reports and helper scripts, but not weights/archives.
+/checkpoints/*
+!/checkpoints/*/
+/checkpoints/*/*
+!/checkpoints/*/*.json
+!/checkpoints/*/*.log
+!/checkpoints/*/*.py
+
+# Training run outputs / visualizations
+attention/
+wandb/
+
+# Local datasets and generated data; retain source modules in data/.
+/data/*
+!/data/*.py
+
+# Font files (too large / not redistributable)
+*.ttf
+*.otf
+
+# Environments
+.venv/
+venv/
+*.egg-info/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store

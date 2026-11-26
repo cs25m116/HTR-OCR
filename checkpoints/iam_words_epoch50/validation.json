@@ -1,0 +1,9 @@
+{
+  "writers": 33,
+  "query_words": 132,
+  "context_words_per_query": 1,
+  "raw_word_character_error_rate": 4.03454231433506,
+  "context_mapped_character_error_rate": 3.3644214162348876,
+  "exact_word_matches": 0,
+  "optimizer_steps": 29550
+}

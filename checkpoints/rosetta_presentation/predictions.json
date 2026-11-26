@@ -1,0 +1,57 @@
+{
+  "kind": "Deliberate overfit on two IAM training pairs",
+  "optimizer_steps": 80,
+  "checkpoint": "rosetta_two_training_pairs.pt",
+  "examples": [
+    {
+      "training_query": "data/iam_lines_writer_split/train/000/a01-077u-08.png",
+      "truth": "on February 20 .",
+      "prediction": "on February 20 .",
+      "ended_with_eos": true,
+      "context_lines": 3,
+      "input_png": "example_1_input.png",
+      "context": [
+        {
+          "image": "data/iam_lines_writer_split/train/000/a05-125-05.png",
+          "transcript": "in Old Palace Yard . About 2,000"
+        },
+        {
+          "image": "data/iam_lines_writer_split/train/000/a05-116-01.png",
+          "transcript": "and her illegitimate baby . For the most"
+        },
+        {
+          "image": "data/iam_lines_writer_split/train/000/a05-125-07.png",
+          "transcript": "on disarmament ."
+        }
+      ],
+      "context_height_pixels": 120,
+      "query_height_pixels": 40,
+      "reference": "on February 20 ."
+    },
+    {
+      "training_query": "data/iam_lines_writer_split/train/001/a01-072x-07.png",
+      "truth": "American administration .",
+      "prediction": "American administration .",
+      "ended_with_eos": true,
+      "context_lines": 3,
+      "input_png": "example_2_input.png",
+      "context": [
+        {
+          "image": "data/iam_lines_writer_split/train/001/a01-072x-02.png",
+          "transcript": "once-and-for-all cash offer of 357million . President"
+        },
+        {
+          "image": "data/iam_lines_writer_split/train/001/a01-072x-01.png",
+          "transcript": "dollar reserves . Dr. Adenauer's answer is the"
+        },
+        {
+          "image": "data/iam_lines_writer_split/train/001/a01-072x-06.png",
+          "transcript": "run the obvious risks in upsetting the new"
+        }
+      ],
+      "context_height_pixels": 120,
+      "query_height_pixels": 40,
+      "reference": "American administration ."
+    }
+  ]
+}

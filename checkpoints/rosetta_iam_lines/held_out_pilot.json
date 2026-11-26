@@ -1,0 +1,284 @@
+{
+  "split": "test",
+  "seed": 44,
+  "context_lines": 2,
+  "max_decode_tokens": 96,
+  "icl_checkpoint": "checkpoints/rosetta_iam_lines/icl_TrAutoreg_8ICLlayers_4ICLheads_relativeCAT_2MaxCtxtLines_19IAM_80synth_fonts_FTscript_ImgAug_PosStatic_scratch.pt",
+  "ocr_checkpoint": "checkpoints/rosetta_iam_ocr/ocr_TrAutoreg_0MaxCtxtLines_100IAM_ImgAug_PosStatic_scratch.pt",
+  "metrics": {
+    "icl": {
+      "queries": 12,
+      "exact_matches": 0,
+      "cer": 1.0,
+      "ter": 1.0,
+      "ended_with_eos": 0,
+      "reference_character_coverage": 0.9322916666666666
+    },
+    "ocr": {
+      "queries": 12,
+      "exact_matches": 0,
+      "cer": 1.0,
+      "ended_with_eos": 0
+    },
+    "fused": {
+      "queries": 12,
+      "exact_matches": 0,
+      "cer": 1.0
+    }
+  },
+  "elapsed_seconds": 13.66,
+  "examples": [
+    {
+      "writer": "520",
+      "query": "data/iam_lines_writer_split/test/520/m02-048-02.png",
+      "reference": "January or early February . Angelina might be a",
+      "context_mapped_reference": "*anuar* or earl* *e*ruar* . Angelina might *e a",
+      "context": [
+        {
+          "image": "data/iam_lines_writer_split/test/520/m02-048-09.png",
+          "text": "research at first hand into matters on which"
+        },
+        {
+          "image": "data/iam_lines_writer_split/test/520/m02-048-05.png",
+          "text": "thinking that he and Angelina would have"
+        }
+      ],
+      "icl": "                                                                                                ",
+      "icl_eos": false,
+      "ocr": "                                                                                                ",
+      "ocr_eos": false,
+      "fused": "                                                                                                "
+    },
+    {
+      "writer": "124",
+      "query": "data/iam_lines_writer_split/test/124/b06-075-06.png",
+      "reference": "convenience . Unity can never be established by",
+      "context_mapped_reference": "convenience . Unity can never be established by",
+      "context": [
+        {
+          "image": "data/iam_lines_writer_split/test/124/b06-075-08.png",
+          "text": "troops being trained on British soil and Polaris ,"
+        },
+        {
+          "image": "data/iam_lines_writer_split/test/124/b06-075-02.png",
+          "text": "further confusion within the movement . Unity"
+        }
+      ],
+      "icl": "                                                                                                ",
+      "icl_eos": false,
+      "ocr": "                                                                                                ",
+      "ocr_eos": false,
+      "fused": "                                                                                                "
+    },
+    {
+      "writer": "088",
+      "query": "data/iam_lines_writer_split/test/088/b01-018-02.png",
+      "reference": "is surely the one thing that it could not survive .",
+      "context_mapped_reference": "is surely the one thin* that it could not sur*i*e .",
+      "context": [
+        {
+          "image": "data/iam_lines_writer_split/test/088/b01-014-02.png",
+          "text": "than could be exercised were she cut off from it ."
+        },
+        {
+          "image": "data/iam_lines_writer_split/test/088/b01-018-01.png",
+          "text": "policy of racial discrimination in any of its countries"
+        }
+      ],
+      "icl": "                                                                                                ",
+      "icl_eos": false,
+      "ocr": "                                                                                                ",
+      "ocr_eos": false,
+      "fused": "                                                                                                "
+    },
+    {
+      "writer": "244",
+      "query": "data/iam_lines_writer_split/test/244/e07-003-04.png",
+      "reference": "content with issuing bulletins on the dangers",
+      "context_mapped_reference": "content with issuing bulletins on the dangers",
+      "context": [
+        {
+          "image": "data/iam_lines_writer_split/test/244/e07-003-02.png",
+          "text": "and predators , is viewed with concern by a"
+        },
+        {
+          "image": "data/iam_lines_writer_split/test/244/e07-003-01.png",
+          "text": "does the balance of nature by killing both pests"
+        }
+      ],
+      "icl": "                                                                                                ",
+      "icl_eos": false,
+      "ocr": "                                                                                                ",
+      "ocr_eos": false,
+      "fused": "                                                                                                "
+    },
+    {
+      "writer": "585",
+      "query": "data/iam_lines_writer_split/test/585/n04-163-01.png",
+      "reference": "\" You should . Next time you 're in Town",
+      "context_mapped_reference": "* *ou should . *e*t time you 're in *o*n",
+      "context": [
+        {
+          "image": "data/iam_lines_writer_split/test/585/n04-130-04.png",
+          "text": "refilled glass and looked over the rim at his"
+        },
+        {
+          "image": "data/iam_lines_writer_split/test/585/n04-163-07.png",
+          "text": "lets me off the chain I 'll take you"
+        }
+      ],
+      "icl": "                                                                                                ",
+      "icl_eos": false,
+      "ocr": "                                                                                                ",
+      "ocr_eos": false,
+      "fused": "                                                                                                "
+    },
+    {
+      "writer": "200",
+      "query": "data/iam_lines_writer_split/test/200/d05-013-01.png",
+      "reference": "the remission of sins ' was added . But Absolution remained .",
+      "context_mapped_reference": "the remission of sins ' was added . But *bsolution remained .",
+      "context": [
+        {
+          "image": "data/iam_lines_writer_split/test/200/d05-013-05.png",
+          "text": "to the Catechism following ' were added . But Confirmation"
+        },
+        {
+          "image": "data/iam_lines_writer_split/test/200/d05-013-03.png",
+          "text": "' or the laying on of hands upon children baptized and"
+        }
+      ],
+      "icl": "                                                                                                ",
+      "icl_eos": false,
+      "ocr": "                                                                                                ",
+      "ocr_eos": false,
+      "fused": "                                                                                                "
+    },
+    {
+      "writer": "028",
+      "query": "data/iam_lines_writer_split/test/028/a02-050-01.png",
+      "reference": "the President back from his travels it might have been",
+      "context_mapped_reference": "the *resi*ent *ac* from his tra*els it mi*ht ha*e *een",
+      "context": [
+        {
+          "image": "data/iam_lines_writer_split/test/028/a02-050-06.png",
+          "text": "in Accra ."
+        },
+        {
+          "image": "data/iam_lines_writer_split/test/028/a02-050-03.png",
+          "text": "Commonwealth was an occasion worthy of his presence ."
+        }
+      ],
+      "icl": "                                                                                                ",
+      "icl_eos": false,
+      "ocr": "                                                                                                ",
+      "ocr_eos": false,
+      "fused": "                                                                                                "
+    },
+    {
+      "writer": "571",
+      "query": "data/iam_lines_writer_split/test/571/n03-038-00.png",
+      "reference": "He had almost entirely settled back into his old",
+      "context_mapped_reference": "*e had al*ost entirely settled bac* into his old",
+      "context": [
+        {
+          "image": "data/iam_lines_writer_split/test/571/n03-038-03.png",
+          "text": "judge always had on the table at dinner , he"
+        },
+        {
+          "image": "data/iam_lines_writer_split/test/571/n03-038-04.png",
+          "text": "did not act as though he found it necessary"
+        }
+      ],
+      "icl": "                                                                                                ",
+      "icl_eos": false,
+      "ocr": "                                                                                                ",
+      "ocr_eos": false,
+      "fused": "                                                                                                "
+    },
+    {
+      "writer": "052",
+      "query": "data/iam_lines_writer_split/test/052/a03-043-01.png",
+      "reference": "Diefenbaker was still ahead in terms of",
+      "context_mapped_reference": "*iefen*aker was sti** a*ea* in ter*s of",
+      "context": [
+        {
+          "image": "data/iam_lines_writer_split/test/052/a03-043-08.png",
+          "text": "seeking an answer ."
+        },
+        {
+          "image": "data/iam_lines_writer_split/test/052/a03-043-04.png",
+          "text": "Pearson 34 per cent ) . How far is Mr."
+        }
+      ],
+      "icl": "                                                                                                ",
+      "icl_eos": false,
+      "ocr": "                                                                                                ",
+      "ocr_eos": false,
+      "fused": "                                                                                                "
+    },
+    {
+      "writer": "351",
+      "query": "data/iam_lines_writer_split/test/351/g07-018a-04.png",
+      "reference": "one of the most intelligent as well as the most",
+      "context_mapped_reference": "one of the most intelligent as well as the most",
+      "context": [
+        {
+          "image": "data/iam_lines_writer_split/test/351/g07-018a-05.png",
+          "text": "sympathetic of Byron's 6entourage in Greece . With"
+        },
+        {
+          "image": "data/iam_lines_writer_split/test/351/g07-018a-00.png",
+          "text": "It may have been then that Trelawny contrived to do"
+        }
+      ],
+      "icl": "                                                                                                ",
+      "icl_eos": false,
+      "ocr": "                                                                                                ",
+      "ocr_eos": false,
+      "fused": "                                                                                                "
+    },
+    {
+      "writer": "654",
+      "query": "data/iam_lines_writer_split/test/654/r02-137-04.png",
+      "reference": "What 's all about ? ' he hissed without",
+      "context_mapped_reference": "*hat 's all about ? ' he hissed without",
+      "context": [
+        {
+          "image": "data/iam_lines_writer_split/test/654/r02-137-03.png",
+          "text": "clenched his fists . ' So that 's what"
+        },
+        {
+          "image": "data/iam_lines_writer_split/test/654/r02-137-07.png",
+          "text": "irritable . You thought that I 'd think"
+        }
+      ],
+      "icl": "                                                                                                ",
+      "icl_eos": false,
+      "ocr": "                                                                                                ",
+      "ocr_eos": false,
+      "fused": "                                                                                                "
+    },
+    {
+      "writer": "481",
+      "query": "data/iam_lines_writer_split/test/481/l04-020-00.png",
+      "reference": "' Of course , Kitty ' , he said fervently , his eyes misty",
+      "context_mapped_reference": "' *f course , *itty ' , he said fervently , his eyes *isty",
+      "context": [
+        {
+          "image": "data/iam_lines_writer_split/test/481/l04-020-01.png",
+          "text": "behind their thick lenses . ' Well , I 'll be off now . See you"
+        },
+        {
+          "image": "data/iam_lines_writer_split/test/481/l04-026-04.png",
+          "text": "pulling on his gloves and adjusting his hat . ' Look , Bob , '"
+        }
+      ],
+      "icl": "                                                                                                ",
+      "icl_eos": false,
+      "ocr": "                                                                                                ",
+      "ocr_eos": false,
+      "fused": "                                                                                                "
+    }
+  ]
+}

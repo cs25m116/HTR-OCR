@@ -1,0 +1,95 @@
+{
+  "split": "valid",
+  "seed": 44,
+  "context_lines": 2,
+  "max_decode_tokens": 64,
+  "icl_checkpoint": "checkpoints/rosetta_iam_lines/icl_TrAutoreg_8ICLlayers_4ICLheads_relativeCAT_2MaxCtxtLines_19IAM_80synth_fonts_FTscript_ImgAug_PosStatic_scratch.pt",
+  "ocr_checkpoint": "checkpoints/rosetta_iam_ocr/ocr_TrAutoreg_0MaxCtxtLines_100IAM_ImgAug_PosStatic_scratch.pt",
+  "metrics": {
+    "icl": {
+      "queries": 3,
+      "exact_matches": 0,
+      "cer": 1.0,
+      "ter": 1.0,
+      "ended_with_eos": 0,
+      "reference_character_coverage": 0.9186991869918699
+    },
+    "ocr": {
+      "queries": 3,
+      "exact_matches": 0,
+      "cer": 1.0,
+      "ended_with_eos": 0
+    },
+    "fused": {
+      "queries": 3,
+      "exact_matches": 0,
+      "cer": 1.0
+    }
+  },
+  "elapsed_seconds": 3.59,
+  "examples": [
+    {
+      "writer": "602",
+      "query": "data/iam_lines_writer_split/valid/602/p02-109-06.png",
+      "reference": "weakly , \" you don't know Gavin . \" \" I 've only met him",
+      "context_mapped_reference": "wea**y , \" you don't *now *avin . \" \" * 've on*y met him",
+      "context": [
+        {
+          "image": "data/iam_lines_writer_split/valid/602/p02-109-03.png",
+          "text": "heart out over ? \" Doc nodded towards the door . \" You"
+        },
+        {
+          "image": "data/iam_lines_writer_split/valid/602/p02-109-02.png",
+          "text": "\" And that 's the man whom you have been eating your"
+        }
+      ],
+      "icl": "                                                                ",
+      "icl_eos": false,
+      "ocr": "                                                                ",
+      "ocr_eos": false,
+      "fused": "                                                                "
+    },
+    {
+      "writer": "238",
+      "query": "data/iam_lines_writer_split/valid/238/e04-079-00.png",
+      "reference": "Cut the moulds and the",
+      "context_mapped_reference": "*ut the moulds and the",
+      "context": [
+        {
+          "image": "data/iam_lines_writer_split/valid/238/e04-079-04.png",
+          "text": "' A ' frames fastened to the floor"
+        },
+        {
+          "image": "data/iam_lines_writer_split/valid/238/e04-079-02.png",
+          "text": "detailed drawings . If you have"
+        }
+      ],
+      "icl": "                                                                ",
+      "icl_eos": false,
+      "ocr": "                                                                ",
+      "ocr_eos": false,
+      "fused": "                                                                "
+    },
+    {
+      "writer": "305",
+      "query": "data/iam_lines_writer_split/valid/305/g02-065-09.png",
+      "reference": "than the impulse of the blood entering them .",
+      "context_mapped_reference": "than the i*pulse of the *lood entering the* .",
+      "context": [
+        {
+          "image": "data/iam_lines_writer_split/valid/305/g02-065-00.png",
+          "text": "Arterial pulsation disappears with cessation of"
+        },
+        {
+          "image": "data/iam_lines_writer_split/valid/305/g02-065-01.png",
+          "text": "ventricular contraction . During cutting or puncture of"
+        }
+      ],
+      "icl": "                                                                ",
+      "icl_eos": false,
+      "ocr": "                                                                ",
+      "ocr_eos": false,
+      "fused": "                                                                "
+    }
+  ]
+}

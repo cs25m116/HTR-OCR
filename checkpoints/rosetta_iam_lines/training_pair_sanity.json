@@ -1,0 +1,20 @@
+{
+  "kind": "deliberate overfit on two training pairs",
+  "steps": 60,
+  "examples": [
+    {
+      "training_query": "data/iam_lines_writer_split/train/000/a01-077u-08.png",
+      "truth": "on February 20 .",
+      "prediction": "on February 20 .",
+      "ended_with_eos": true,
+      "context_lines": 3
+    },
+    {
+      "training_query": "data/iam_lines_writer_split/train/001/a01-072x-07.png",
+      "truth": "American administration .",
+      "prediction": "American administration .",
+      "ended_with_eos": true,
+      "context_lines": 3
+    }
+  ]
+}
