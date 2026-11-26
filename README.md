@@ -12,6 +12,29 @@ This workspace contains the Rosetta-HTR code accompanying **Few-Shot Writer Adap
 
 The figure demo classifies pre-localized lowercase characters. The paper's **3.92% IAM CER** is a full-line result obtained by fusing a context-driven model with a separate standard OCR model. The public trainer runs the configured branch of Rosetta-HTR. The commands here cover the locally available workflows and their outputs. [Paper, Sections 3–4](https://arxiv.org/html/2603.29450)
 
+### Writer-conditioned cross-attention examples
+
+The red ring marks each query character; blue highlights show labeled glyphs from the same writer that receive strong cross-attention. These are selected character-level examples, not full-line OCR predictions.
+
+<table>
+  <tr>
+    <td><img src="images/writer_cross_attention_w.png" alt="Cross-attention example for the query character w" width="420"></td>
+    <td><img src="images/writer_cross_attention_d.png" alt="Cross-attention example for the query character d" width="420"></td>
+  </tr>
+  <tr>
+    <td align="center"><sub>Query character: w</sub></td>
+    <td align="center"><sub>Query character: d</sub></td>
+  </tr>
+  <tr>
+    <td><img src="images/writer_cross_attention_a.png" alt="Cross-attention example for the query character a" width="420"></td>
+    <td><img src="images/writer_cross_attention_t.png" alt="Cross-attention example for the query character t" width="420"></td>
+  </tr>
+  <tr>
+    <td align="center"><sub>Query character: a</sub></td>
+    <td align="center"><sub>Query character: t</sub></td>
+  </tr>
+</table>
+
 ## 1. Set up the Python environment
 
 Run the commands below from the repository root in Bash or Zsh. Use Python 3.11 or 3.12. The local runs used Python 3.11 and CPU.
